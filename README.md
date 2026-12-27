@@ -98,27 +98,8 @@ To build the dashboard, follow `powerbi/POWER_BI_GUIDE.md`.
   highest-volume product — accurate enough to meaningfully improve reorder
   timing without needing a complex model
 
-### Stockout Rate by Category
-![Stockout Rate by Category](images/stockout_rate_by_category.png)
-
-### Stockout Rate by Region
-![Stockout Rate by Region](images/stockout_rate_by_region.png)
-
-### Inventory Turnover by Category
-![Inventory Turnover](images/inventory_turnover_by_category.png)
-
-### Supplier Lead Time vs. Stockout Rate
-![Supplier Lead Time vs Stockouts](images/supplier_lead_time_vs_stockouts.png)
-
-### Spoilage Cost by Category
-![Spoilage Cost by Category](images/spoilage_cost_by_category.png)
 
 ## Demand Forecast vs. Actual
-
-A simple 4-week moving-average forecast was tested against actual weekly
-demand for the highest-volume product in the catalog:
-
-![Demand Forecast vs Actual](images/demand_forecast_vs_actual.png)
 
 **Interpretation:** even this simple approach tracks actual demand closely
 (~7% MAPE), suggesting a low-maintenance forecasting layer could meaningfully
@@ -135,4 +116,4 @@ tighten reorder timing chain-wide, especially ahead of seasonal demand spikes.
   service-level gains
 - Publish the Power BI dashboard to the Power BI Service and link it here
 
--
+
